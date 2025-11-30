@@ -1,0 +1,10 @@
+com\castor\spotify\pages\HomePage.class
+com\castor\spotify\pages\LoginPage.class
+com\castor\spotify\steps\SearchSteps.class
+com\castor\spotify\utils\WaitUtils.class
+com\castor\spotify\tasks\LoginWith.class
+com\castor\spotify\runners\CucumberTestSuite.class
+com\castor\spotify\questions\SearchResultsContains.class
+com\castor\spotify\tasks\SearchFor.class
+com\castor\spotify\steps\PlaylistsSteps.class
+com\castor\spotify\steps\LoginSteps.class
